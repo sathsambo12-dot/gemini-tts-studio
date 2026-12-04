@@ -1,0 +1,9 @@
+node_modules
+.venv-vox
+.venv
+.env
+.env.*
+!.env.example
+dist
+data/local-voices
+.git
